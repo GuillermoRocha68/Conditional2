@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mr. Rocha’s English Class: Present Hypothetical Conditional 2</title>
+    <!-- Tailwind CSS for modern responsive styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js for beautiful, colorful analytics -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            font-family: 'Lexend', sans-serif; 
+            background-color: #f8fafc; 
+            color: #0f172a; 
+        }
+        .serif-text {
+            font-family: 'Playfair Display', serif;
+        }
+        .hidden { display: none !important; }
+        .word-pill { 
+            transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1); 
+            user-select: none; 
+        }
+        .word-pill:active { transform: scale(0.95); }
+        .input-correct { 
+            border-color: #10b981 !important; 
+            background-color: #ecfdf5 !important; 
+            color: #065f46 !important; 
+        }
+        .input-incorrect { 
+            border-color: #f43f5e !important; 
+            background-color: #fff1f2 !important; 
+            color: #9f1239 !important; 
+        }
+        audio { height: 36px; outline: none; }
+        /* Smooth transitions for sections */
+        section {
+            animation: fadeIn 0.4s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between">
+
+    <!-- TOP HEADER & PROGRESS BAR -->
+    <header class="bg-indigo-950 text-white shadow-md sticky top-0 z-50">
+        <div class="max-w-5xl mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center gap-2">
+            <div class="text-center md:text-left">
+                <h1 class="text-xl md:text-2xl font-bold tracking-tight text-indigo-100">Mr. Rocha’s English Class</h1>
+                <h2 class="text-sm md:text-base font-medium text-indigo-300">Present Hypothetical Conditional 2</h2>
+            </div>
+            <!-- Live Progress Bubble -->
+            <div class="bg-indigo-900/60 border border-indigo-700 rounded-full px-4 py-1.5 text-xs font-semibold tracking-wider text-indigo-200 shadow-sm" id="progress-bubble">
+                Section 1 of 8
+            </div>
+        </div>
+        <!-- Fluid Progress Bar -->
+        <div class="w-full bg-indigo-950 h-2.5">
+            <div id="progress-bar" class="bg-gradient-to-r from-emerald-400 to-cyan-400 h-2.5 transition-all duration-500 ease-out" style="width: 12.5%"></div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl w-full mx-auto px-4 py-8 flex-grow">
+        
+        <!-- SECTION 0: STUDENT DETAILS & TUTORIAL -->
+        <section id="section-0" class="bg-white rounded-2xl shadow-md p-6 md:p-10 border border-slate-200">
+            <div class="border-b border-slate-100 pb-6 mb-8">
+                <span class="text-xs font-bold tracking-wider text-indigo-600 uppercase">Welcome Student</span>
+                <h3 class="text-3xl font-extrabold text-slate-900 mt-1">Classroom Worksheet</h3>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-2">Student Name <span class="text-red-500">*</span></label>
+                    <input type="text" id="student-name" class="w-full border border-slate-300 rounded-xl px-4 py-3 text-slate-800 placeholder-slate-400 focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 focus:outline-none transition-all" placeholder="Type your full name here...">
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-2">Select Date <span class="text-red-500">*</span></label>
+                    <!-- Dropdown Calendar Picker -->
+                    <input type="date" id="student-date" class="w-full border border-slate-300 rounded-xl px-4 py-3 text-slate-800 focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 focus:outline-none transition-all">
+                </div>
+            </div>
+            
+            <!-- Academic Grammar Box -->
+            <div class="bg-indigo-50/80 rounded-2xl p-6 md:p-8 border border-indigo-100">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="p-2 bg-indigo-600 text-white rounded-lg shadow-sm">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                    </div>
+                    <h4 class="text-lg font-bold text-indigo-950">Second Conditional Review</h4>
+                </div>
+                <p class="text-slate-700 leading-relaxed mb-6">
+                    We use the <strong>second conditional</strong> to talk about imaginary, hypothetical, or highly unlikely situations in the present or future, alongside their imagined outcomes.
+                </p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                    <div class="bg-white p-5 rounded-xl border border-indigo-100/50 shadow-sm">
+                        <p class="text-xs font-bold uppercase tracking-wider text-indigo-600 mb-1">Standard Formula</p>
+                        <p class="text-base md:text-lg font-mono font-semibold text-slate-800">If + Past Simple, would + base verb</p>
+                    </div>
+                    <div class="bg-white p-5 rounded-xl border border-indigo-100/50 shadow-sm">
+                        <p class="text-xs font-bold uppercase tracking-wider text-indigo-600 mb-1">Common Subjunctive Note</p>
+                        <p class="text-slate-700 text-sm">
+                            With <em>I / he / she / it</em>, we routinely use <strong>were</strong> instead of <em>was</em> in formal writing.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="space-y-3">
+                    <p class="text-sm font-semibold text-slate-800">Study Examples:</p>
+                    <ul class="space-y-2.5">
+                        <li class="flex items-start gap-2.5 text-sm text-slate-700">
+                            <span class="text-indigo-600 font-bold mt-0.5">•</span>
+                            <span><strong>If I had</strong> more free time, I <strong>would learn</strong> French. <em class="text-slate-500">(Improbable; I don't have time now)</em></span>
+                        </li>
+                        <li class="flex items-start gap-2.5 text-sm text-slate-700">
+                            <span class="text-indigo-600 font-bold mt-0.5">•</span>
+                            <span><strong>If she lived</strong> closer, we <strong>would meet</strong> every weekend. <em class="text-slate-500">(Imaginary; she lives far away)</em></span>
+                        </li>
+                        <li class="flex items-start gap-2.5 text-sm text-slate-700">
+                            <span class="text-indigo-600 font-bold mt-0.5">•</span>
+                            <span><strong>If I were</strong> you, I <strong>would talk</strong> to the teacher. <em class="text-slate-500">(Advisory hypothetical)</em></span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 1: ACTIVITY 1 (Cloze) -->
+        <section id="section-1" class="hidden bg-white rounded-2xl shadow-md p-6 md:p-10 border border-slate-200">
+            <div class="border-b border-slate-100 pb-4 mb-6">
+                <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Activity 1</span>
+                <h3 class="text-2xl font-bold text-slate-950 mt-1">Cloze Exercise: Present Hypothetical (Level B2)</h3>
+                <p class="text-sm text-slate-500 mt-1">Complete the sentences using the correct conditional verb forms. (Grade 8 interests focus)</p>
+            </div>
+
+            <!-- Affirmative, Negative, and Interrogative Examples at the top -->
+            <div class="bg-indigo-50 border border-indigo-100 rounded-xl p-4 mb-6 text-sm">
+                <p class="font-bold text-indigo-950 mb-2">Study Patterns:</p>
+                <ul class="space-y-2">
+                    <li class="text-slate-700">
+                        <span class="font-bold text-emerald-600 uppercase text-xs mr-2">[Affirmative]</span>
+                        <span>If I <strong>had</strong> a PlayStation 5, I <strong>would invite</strong> you over.</span>
+                    </li>
+                    <li class="text-slate-700">
+                        <span class="font-bold text-rose-600 uppercase text-xs mr-2">[Negative]</span>
+                        <span>If he <strong>didn't study</strong>, he <strong>wouldn't pass</strong> the robotics test.</span>
+                    </li>
+                    <li class="text-slate-700">
+                        <span class="font-bold text-amber-600 uppercase text-xs mr-2">[Interrogative]</span>
+                        <span>What <strong>would you do</strong> if you <strong>found</strong> a lost dog?</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <div id="act1-container" class="space-y-6">
+                <!-- Loaded dynamically by JS -->
+            </div>
+            
+            <!-- Check Button Section -->
+            <div class="mt-8 pt-6 border-t border-slate-100 flex justify-end">
+                <button id="check-act1-btn" onclick="checkAct1()" class="bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white font-bold py-2.5 px-6 rounded-xl shadow-md transition-all text-sm">
+                    Verify Activity 1 Answers
+                </button>
+            </div>
+        </section>
+
+        <!-- SECTION 2: ACTIVITY 2 (Reading & MCQ) -->
+        <section id="section-2" class="hidden bg-white rounded-2xl shadow-md p-6 md:p-10 border border-slate-200">
+            <div class="border-b border-slate-100 pb-4 mb-6">
+                <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Activity 2</span>
+                <h3 class="text-2xl font-bold text-slate-950 mt-1">Reading Comprehension & Analysis (Level C1/B1)</h3>
+                <p class="text-sm text-slate-500 mt-1">Analyze the advanced academic passage below and choose the single correct answer for each query.</p>
+            </div>
+            
+            <!-- C1 Passage -->
+            <div class="bg-slate-50 border border-slate-200 p-6 md:p-8 rounded-2xl mb-8 leading-relaxed shadow-inner">
+                <h4 class="text-xl font-bold text-slate-900 mb-4 text-center serif-text italic">The Hypothetical E-Sports Academy</h4>
+                <div class="space-y-4 text-slate-700 text-sm md:text-base font-normal">
+                    <p>Imagine a world where professional video gaming is taught with the same academic rigor as mathematics or physics. If such an institution existed, it would radically transform the landscape of competitive e-sports. Students wouldn't just play games; they would study strategy, hand-eye coordination, and psychological resilience under unprecedented pressure.</p>
+                    <p>If a teenager were accepted into this prestigious academy, they would undergo a rigorous daily schedule. If they didn't maintain a strict physical fitness routine, their cognitive reflexes would inevitably decline. Coaches emphasize that physical health is the foundation of digital agility. Furthermore, if a student failed to pass their theoretical tactics exams, they would be immediately benched from the weekend tournaments.</p>
+                    <p>Consider the equipment. If the academy received unlimited funding from tech conglomerates, it would provide state-of-the-art neural feedback monitors. These devices would analyze a player's stress levels in real-time. If a player's heart rate spiked uncontrollably during a match, the monitor would alert the coach to initiate breathing exercises.</p>
+                    <p>However, the pressure would be immense. If the athletes didn't learn to balance their virtual lives with reality, they might suffer from severe burnout. Psychologists would be on staff full-time. If I were the director of this academy, I would mandate mandatory outdoor excursions. If the students spent too much time in the glow of their monitors, they would lose touch with the physical world.</p>
+                    <p>Ultimately, this hypothetical academy highlights the evolving nature of skill and dedication. Even if society were resistant to the idea at first, the sheer talent produced by such a demanding curriculum would undeniably legitimize e-sports as a formidable athletic discipline.</p>
+                </div>
+            </div>
+
+            <!-- Questions Container -->
+            <div id="act2-container" class="space-y-8">
+                <!-- Loaded dynamically by JS -->
+            </div>
+            
+            <div class="mt-8 pt-6 border-t border-slate-100 flex justify-end">
+                <button id="check-act2-btn" onclick="checkAct2()" class="bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white font-bold py-2.5 px-6 rounded-xl shadow-md transition-all text-sm">
+                    Verify Reading Comprehension Answers
+                </button>
+            </div>
+        </section>
+
+        <!-- SECTION 3: ACTIVITY 3 (Open Answer + Images) -->
+        <section id="section-3" class="hidden bg-white rounded-2xl shadow-md p-6 md:p-10 border border-slate-200">
+            <div class="border-b border-slate-100 pb-4 mb-6">
+                <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Activity 3</span>
+                <h3 class="text-2xl font-bold text-slate-950 mt-1">Creative Writing: Imaginary Scenarios</h3>
+                <p class="text-sm text-slate-500 mt-1">Write out complete conditional sentences in response to the prompts below.</p>
+            </div>
+            
+            <div class="space-y-10" id="act3-container">
+                <!-- Item 1 -->
+                <div class="bg-slate-50/50 p-5 rounded-xl border border-slate-200">
+                    <p class="font-semibold text-slate-800 text-base mb-3">1. What would you do if a friend invited you to the World Cup?</p>
+                    <textarea id="act3-q1" class="w-full border border-slate-300 rounded-xl p-3 mb-4 focus:ring-2 focus:ring-indigo-500 focus:outline-none text-sm transition-all h-24" placeholder="If a friend invited me..."></textarea>
+                    <div class="bg-slate-200 rounded-xl overflow-hidden flex justify-center items-center h-48 border border-slate-300">
+                        <img src="image1.jpg" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'%23cbd5e1\'/><text x=\'50%\' y=\'50%\' font-family=\'Lexend, sans-serif\' font-size=\'14\' text-anchor=\'middle\' fill=\'%23475569\' dy=\'.3em\'>[ Image 1: FIFA World Cup Stadium ]</text></svg>'" class="max-h-full max-w-full object-contain" alt="World Cup Arena">
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="bg-slate-50/50 p-5 rounded-xl border border-slate-200">
+                    <p class="font-semibold text-slate-800 text-base mb-3">2. What would you do if you saw a ghost?</p>
+                    <textarea id="act3-q2" class="w-full border border-slate-300 rounded-xl p-3 mb-4 focus:ring-2 focus:ring-indigo-500 focus:outline-none text-sm transition-all h-24" placeholder="If I saw a ghost..."></textarea>
+                    <div class="bg-slate-200 rounded-xl overflow-hidden flex justify-center items-center h-48 border border-slate-300">
+                        <img src="image2.jpg" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'%23cbd5e1\'/><text x=\'50%\' y=\'50%\' font-family=\'Lexend, sans-serif\' font-size=\'14\' text-anchor=\'middle\' fill=\'%23475569\' dy=\'.3em\'>[ Image 2: Mysterious Ghost Shadow ]</text></svg>'" class="max-h-full max-w-full object-contain" alt="Ghost">
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="bg-slate-50/50 p-5 rounded-xl border border-slate-200">
+                    <p class="font-semibold text-slate-800 text-base mb-3">3. What would you say if your parents gave you a car for your birthday?</p>
+                    <textarea id="act3-q3" class="w-full border border-slate-300 rounded-xl p-3 mb-4 focus:ring-2 focus:ring-indigo-500 focus:outline-none text-sm transition-all h-24" placeholder="If they bought me a car..."></textarea>
+                    <div class="bg-slate-200 rounded-xl overflow-hidden flex justify-center items-center h-48 border border-slate-300">
+                        <img src="image3.jpg" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'%23cbd5e1\'/><text x=\'50%\' y=\'50%\' font-family=\'Lexend, sans-serif\' font-size=\'14\' text-anchor=\'middle\' fill=\'%23475569\' dy=\'.3em\'>[ Image 3: New Sports Car ]</text></svg>'" class="max-h-full max-w-full object-contain" alt="Gift Car">
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="bg-slate-50/50 p-5 rounded-xl border border-slate-200">
+                    <p class="font-semibold text-slate-800 text-base mb-3">4. How would you feel if your team won the Copa Fortaleza?</p>
+                    <textarea id="act3-q4" class="w-full border border-slate-300 rounded-xl p-3 mb-4 focus:ring-2 focus:ring-indigo-500 focus:outline-none text-sm transition-all h-24" placeholder="If our squad won the cup..."></textarea>
+                    <div class="bg-slate-200 rounded-xl overflow-hidden flex justify-center items-center h-48 border border-slate-300">
+                        <img src="image4.jpg" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'%23cbd5e1\'/><text x=\'50%\' y=\'50%\' font-family=\'Lexend, sans-serif\' font-size=\'14\' text-anchor=\'middle\' fill=\'%23475569\' dy=\'.3em\'>[ Image 4: Championship Cup Copa Fortaleza ]</text></svg>'" class="max-h-full max-w-full object-contain" alt="Copa Fortaleza Trophy">
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="bg-slate-50/50 p-5 rounded-xl border border-slate-200">
+                    <p class="font-semibold text-slate-800 text-base mb-3">5. How would you feel and what would you do if you got fantastic grades in the third trimester?</p>
+                    <textarea id="act3-q5" class="w-full border border-slate-300 rounded-xl p-3 mb-4 focus:ring-2 focus:ring-indigo-500 focus:outline-none text-sm transition-all h-24" placeholder="If I received fantastic grades..."></textarea>
+                    <div class="bg-slate-200 rounded-xl overflow-hidden flex justify-center items-center h-48 border border-slate-300">
+                        <img src="image5.jpg" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'%23cbd5e1\'/><text x=\'50%\' y=\'50%\' font-family=\'Lexend, sans-serif\' font-size=\'14\' text-anchor=\'middle\' fill=\'%23475569\' dy=\'.3em\'>[ Image 5: Outstanding Report Card A+ ]</text></svg>'" class="max-h-full max-w-full object-contain" alt="Perfect Grades">
+                    </div>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="bg-slate-50/50 p-5 rounded-xl border border-slate-200">
+                    <p class="font-semibold text-slate-800 text-base mb-3">6. What would you do if you found money in the street?</p>
+                    <textarea id="act3-q6" class="w-full border border-slate-300 rounded-xl p-3 mb-4 focus:ring-2 focus:ring-indigo-500 focus:outline-none text-sm transition-all h-24" placeholder="If I happened to spot money..."></textarea>
+                    <div class="bg-slate-200 rounded-xl overflow-hidden flex justify-center items-center h-48 border border-slate-300">
+                        <img src="image6.jpg" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'%23cbd5e1\'/><text x=\'50%\' y=\'50%\' font-family=\'Lexend, sans-serif\' font-size=\'14\' text-anchor=\'middle\' fill=\'%23475569\' dy=\'.3em\'>[ Image 6: Wallet with cash on the pavement ]</text></svg>'" class="max-h-full max-w-full object-contain" alt="Money in street">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-8 pt-6 border-t border-slate-100 flex justify-end">
+                <button id="check-act3-btn" onclick="lockAct3()" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-2.5 px-6 rounded-xl shadow-md transition-all text-sm">
+                    Lock Response Fields
+                </button>
+            </div>
+        </section>
+
+        <!-- SECTION 4: ACTIVITY 4 (Sentence Builder - Tap & Build) -->
+        <section id="section-4" class="hidden bg-white rounded-2xl shadow-md p-6 md:p-10 border border-slate-200">
+            <div class="border-b border-slate-100 pb-4 mb-6">
+                <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Activity 4</span>
+                <h3 class="text-2xl font-bold text-slate-950 mt-1">Syntax Builder: Unscramble the Sentences</h3>
+                <p class="text-sm text-slate-500 mt-1">Tap the word chips in the bank in correct sequence to construct complete hypothetical sentences.</p>
+            </div>
+            
+            <div id="act4-container" class="space-y-8">
+                <!-- Generated dynamically by JS -->
+            </div>
+            
+            <div class="mt-8 pt-6 border-t border-slate-100 flex justify-end">
+                <button id="check-act4-btn" onclick="checkAct4()" class="bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white font-bold py-2.5 px-6 rounded-xl shadow-md transition-all text-sm">
+                    Verify Sentence Syntax
+                </button>
+            </div>
+        </section>
+
+        <!-- SECTION 5: ACTIVITY 5 (Writing Practice) -->
+        <section id="section-5" class="hidden bg-white rounded-2xl shadow-md p-6 md:p-10 border border-slate-200">
+            <div class="border-b border-slate-100 pb-4 mb-6">
+                <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Activity 5</span>
+                <h3 class="text-2xl font-bold text-slate-950 mt-1">Formal Composition Practice</h3>
+                <p class="text-sm text-slate-500 mt-1">Apply your knowledge to formulate a complete essay or formal response matching Mr. Rocha's prompt guidelines.</p>
+            </div>
+            
+            <div class="bg-indigo-50 border border-indigo-100 rounded-xl p-5 mb-6 text-slate-800 text-sm">
+                <p class="font-bold mb-2">Essay Requirements:</p>
+                <ul class="list-disc pl-5 space-y-1">
+                    <li>Minimum length: <span class="font-bold text-indigo-900">120 words</span></li>
+                    <li>Utilize at least <span class="font-bold text-indigo-900">two (2)</span> distinct second conditional structures.</li>
+                    <li>Check your syntax, capitalization, punctuation, and subject-verb agreement before analyzing.</li>
+                </ul>
+                <p class="font-bold mt-4 text-indigo-950">Prompt:</p>
+                <p class="italic text-slate-700">"If you had unlimited resources and were appointed as the Director of Educational Technology in your country, how would you design a modern, student-centric academic system?"</p>
+            </div>
+            
+            <textarea id="act5-textarea" class="w-full border border-slate-300 rounded-2xl p-4 focus:ring-2 focus:ring-indigo-500 focus:outline-none h-60 text-slate-800 text-sm leading-relaxed" placeholder="Write your composition here..."></textarea>
+            
+            <div class="flex justify-between items-center mt-3 text-xs text-slate-500 font-medium">
+                <span id="act5-wordcount" class="bg-slate-100 rounded-full px-3 py-1 border border-slate-200">Word Count: 0</span>
+                <span class="italic">Syntactic validation is processed on verify.</span>
+            </div>
+            
+            <div id="act5-feedback" class="mt-6 hidden p-5 rounded-xl border"></div>
+            
+            <div class="mt-8 pt-6 border-t border-slate-100 flex justify-end">
+                <button id="check-act5-btn" onclick="checkAct5()" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-2.5 px-6 rounded-xl shadow-md transition-all text-sm">
+                    Verify Writing & Structural Elements
+                </button>
+            </div>
+        </section>
+
+        <!-- SECTION 6: ACTIVITY 6 (Likert Self-Evaluation) -->
+        <section id="section-6" class="hidden bg-white rounded-2xl shadow-md p-6 md:p-10 border border-slate-200">
+            <div class="border-b border-slate-100 pb-4 mb-6">
+                <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Activity 6</span>
+                <h3 class="text-2xl font-bold text-slate-950 mt-1">Learning Self-Evaluation (Likert Scale)</h3>
+                <p class="text-sm text-slate-500 mt-1">Reflect honestly on your understanding of the second conditional material. (1 = Strongly Disagree, 5 = Strongly Agree)</p>
+            </div>
+            
+            <div class="overflow-x-auto rounded-xl border border-slate-200 shadow-sm">
+                <table class="w-full text-left border-collapse text-sm">
+                    <thead>
+                        <tr class="bg-slate-50 text-slate-700 border-b border-slate-200">
+                            <th class="p-4 font-semibold">Statement</th>
+                            <th class="p-4 text-center font-semibold w-14">1</th>
+                            <th class="p-4 text-center font-semibold w-14">2</th>
+                            <th class="p-4 text-center font-semibold w-14">3</th>
+                            <th class="p-4 text-center font-semibold w-14">4</th>
+                            <th class="p-4 text-center font-semibold w-14">5</th>
+                        </tr>
+                    </thead>
+                    <tbody id="act6-container" class="divide-y divide-slate-100">
+                        <!-- Generated dynamically by JS -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- SECTION 7: DETAILED RESULTS & ANALYTICS -->
+        <section id="section-7" class="hidden bg-white rounded-2xl shadow-md p-6 md:p-10 border border-slate-200">
+            <div class="border-b border-slate-100 pb-6 mb-8 text-center">
+                <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Worksheet Complete</span>
+                <h3 class="text-3xl font-extrabold text-slate-950 mt-1">Your Personalized Performance Dashboard</h3>
+                <p class="text-sm text-slate-500 mt-2" id="results-student-info"></p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch mb-10">
+                <!-- Circular/Percentage Gauge -->
+                <div class="lg:col-span-5 bg-gradient-to-br from-indigo-900 to-slate-950 text-white rounded-2xl p-8 flex flex-col justify-between items-center shadow-md">
+                    <div class="text-center">
+                        <span class="text-xs font-bold uppercase tracking-wider text-indigo-300">Composite Score</span>
+                        <div id="final-score-circle" class="text-6xl md:text-7xl font-extrabold text-cyan-400 my-6">0%</div>
+                    </div>
+                    <div class="text-center">
+                        <p id="final-score-text" class="text-indigo-100 text-sm leading-relaxed max-w-xs mx-auto"></p>
+                    </div>
+                </div>
+                
+                <!-- Chart Container -->
+                <div class="lg:col-span-7 bg-slate-50 border border-slate-200 rounded-2xl p-6 min-h-[320px] flex flex-col justify-center shadow-inner">
+                    <div class="relative w-full h-full max-h-[300px]">
+                        <canvas id="resultsChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Specific Recommendations -->
+            <div>
+                <h4 class="text-xl font-bold text-slate-900 mb-4 flex items-center gap-2">
+                    <svg class="w-6 h-6 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 .364l-.707 .707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+                    Mr. Rocha's Academic Advisory Recommendations
+                </h4>
+                <div class="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 md:p-8">
+                    <ul id="recommendations-list" class="space-y-4">
+                        <!-- JS Generated -->
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- STICKY ACTION & NAVIGATION NAVIGATION BAR -->
+        <div class="flex justify-between items-center bg-white p-4 rounded-2xl shadow-lg border border-slate-200 mt-8 sticky bottom-4 z-40">
+            <button id="btn-prev" onclick="prevSection()" class="hidden bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold py-2.5 px-5 rounded-xl transition-all text-sm border border-slate-300">
+                ← Back
+            </button>
+            <div class="flex-grow"></div>
+            <button id="btn-next" onclick="nextSection()" class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2.5 px-6 rounded-xl transition-all text-sm shadow-md">
+                Next Activity →
+            </button>
+            <button id="btn-submit" onclick="submitWorksheet()" class="hidden bg-red-600 hover:bg-red-700 text-white font-bold py-2.5 px-8 rounded-xl transition-all text-sm shadow-lg hover:shadow-red-500/20">
+                Submit & Grade Worksheet
+            </button>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 text-slate-400 py-6 text-center text-xs border-t border-slate-800">
+        <p>© 2026 Colegio El Divino Salvador. Formal English Language Academy curriculum - Mr. Rocha.</p>
+    </footer>
+
+    <script>
+        // --- WORKSHEET APP CONTROLLER STATE ---
+        const totalSections = 8; // 0 to 7
+        let currentSection = 0;
+        let chartInstance = null;
+        
+        const state = {
+            scores: { act1: 0, act2: 0, act4: 0, act5_quality: 0 },
+            maxScores: { act1: 20, act2: 8, act4: 8, act5_quality: 100 },
+            completed: { act1: false, act2: false, act3: false, act4: false, act5: false, act6: false },
+            act4Answers: [] 
+        };
+
+        // --- ACTIVITY 1 VERB CLOZE DATA (B2, Shuffled, Grade 8 Boy Motifs) ---
+        const act1Data = [
+            { id: 1, text: "If I [input] (have) the new PlayStation 5, I would invite you over to play FIFA.", answer: "had" },
+            { id: 2, text: "He wouldn't fail the robotics challenge if he [input] (study) the code architecture more.", answer: "studied" },
+            { id: 3, text: "What [input] (you/do) if you won a VIP trip to watch Real Madrid play?", answer: "would you do" },
+            { id: 4, text: "If I [input] (be) you, I would try out for the high-school basketball team.", answer: "were" },
+            { id: 5, text: "We [input] (win) the soccer match if our star striker weren't sitting on the bench.", answer: "would win" },
+            { id: 6, text: "If he [input] (know) how to write Python scripts, he would create a customized game.", answer: "knew" },
+            { id: 7, text: "[input] (you/travel) to space if you were offered a free spacecraft seat?", answer: "Would you travel" },
+            { id: 8, text: "If they didn't scroll on TikTok, they [input] (finish) their training plan early.", answer: "would finish" },
+            { id: 9, text: "I wouldn't stress about the science exam if I [input] (prepare) my review guide yesterday.", answer: "prepared" },
+            { id: 10, text: "If my gaming connection [input] (not/be) so slow, I wouldn't lag out during matches.", answer: "wasn't", alt: "weren't" },
+            { id: 11, text: "If she lived closer to the skatepark, we [input] (ride) our skateboards there together.", answer: "would ride" },
+            { id: 12, text: "He [input] (not/buy) those expensive basketball shoes if he had to earn the money.", answer: "wouldn't buy", alt: "would not buy" },
+            { id: 13, text: "If I [input] (have) a superpower, I would instantly choose teleportation.", answer: "had" },
+            { id: 14, text: "We would go track racing if it [input] (not/rain) heavily outside.", answer: "didn't rain", alt: "did not rain" },
+            { id: 15, text: "If you [input] (find) a mysterious treasure map, would you follow it?", answer: "found" },
+            { id: 16, text: "They [input] (be) stronger if they stuck to their athletic fitness routine.", answer: "would be" },
+            { id: 17, text: "If our school [input] (have) a dedicated gaming lounge, everyone would stay after class.", answer: "had" },
+            { id: 18, text: "I [input] (ask) for a spot on his league team if I were more confident.", answer: "would ask" },
+            { id: 19, text: "If he [input] (eat) healthier meals, he would outrun the defenders easily.", answer: "ate" },
+            { id: 20, text: "If I didn't have assignments to complete, I [input] (go) straight to the movie theater.", answer: "would go" }
+        ].sort(() => Math.random() - 0.5);
+
+        // --- ACTIVITY 2 QUESTIONS (B1, Shuffled Options) ---
+        const act2Questions = [
+            { q: "1. What is the central topic of the provided passage?", options: ["The adverse effects of screen time on teenagers.", "An innovative vision of high-tier competitive e-sports instruction.", "How to assemble high-end gaming accessories.", "Why classical sports disciplines outmatch competitive gaming."], correct: 1 },
+            { q: "2. What would trigger a decline in a student's cognitive reflexes?", options: ["Experiencing sudden hardware failure.", "Failing to maintain physical fitness requirements.", "Receiving insufficient tech funding.", "Skipping weekend tournament operations."], correct: 1 },
+            { q: "3. What represents the condition for a student being barred from active tournament play?", options: ["Failure to pass theoretical tactical evaluations.", "Refusing to use mandatory biometric monitors.", "Playing past their scheduled training hours.", "Spending too much time outside academic facilities."], correct: 0 },
+            { q: "4. What primary analytical function would the neural feedback monitors perform?", options: ["Calculating advanced in-game strategy pathings.", "Evaluating the player's real-time psychological stress profiles.", "Directly adjusting computer hardware performance parameters.", "Streaming live match data back to the coach's home."], correct: 1 },
+            { q: "5. What therapeutic action would a coach take if a participant's heart rate became excessively elevated?", options: ["Request a psychological medical assessment.", "Prompt the player to commence tactical breathing methods.", "Expel the participant from the digital lobby immediately.", "Inquire if their parents could attend class."], correct: 1 },
+            { q: "6. Why does the institution retain dedicated psychological staff members?", options: ["To guarantee students succeed in mathematical testing.", "To proactively prevent severe burnouts from academic pressure.", "To teach the rich cultural history of computer sciences.", "To run testing on newly released interactive software."], correct: 1 },
+            { q: "7. What would the academy's director mandate if they were in charge?", options: ["Mandatory prolonged periods of focus training.", "Compulsory natural outdoor excursions.", "A strict elimination of weekend holidays.", "Increased carbohydrate intake diets."], correct: 1 },
+            { q: "8. What is the ultimate hypothetical outcome predicted by the writer?", options: ["Young adults would slowly lose touch with physical reality.", "Societal resistance would collapse the tech infrastructure.", "Undeniable academic validation of e-sports as a legitimate field.", "Standard public schooling frameworks would dissolve."], correct: 2 }
+        ].map(q => {
+            const correctOpt = q.options[q.correct];
+            const shuffled = [...q.options].sort(() => Math.random() - 0.5);
+            return { ...q, options: shuffled, correctIndex: shuffled.indexOf(correctOpt) };
+        });
+
+        // --- ACTIVITY 4 DATA (Sentence Builder / Syntax Builder with Audio fallbacks) ---
+        const act4Data = [
+            { num: 1, words: "more if i guitar to had time would the learn play i".split(" "), correct: "If I had more time, I would learn to play the guitar.", audio: "audio1.mp3" },
+            { num: 2, words: "near my lived school together would if she house to we walk".split(" "), correct: "If she lived near my house, we would walk to school together.", audio: "audio2.mp3" },
+            { num: 3, words: "more practiced they if would the match win they".split(" "), correct: "If they practiced more, they would win the match.", audio: "audio3.mp3" },
+            { num: 4, words: "tired basketball practice he go if to were wouldn’t he".split(" "), correct: "If he were tired, he wouldn’t go to basketball practice.", audio: "audio4.mp3" },
+            { num: 5, words: "a movie have if didn’t would tonight homework watch we we".split(" "), correct: "If we didn’t have homework, we would watch a movie tonight.", audio: "audio5.mp3" },
+            { num: 6, words: "busy come if my the event parents school were to they wouldn’t".split(" "), correct: "If my parents were busy, they wouldn’t come to the school event.", audio: "audio6.mp3" },
+            { num: 7, words: "would found what a wallet if the street in you do you".split(" "), correct: "What would you do if you found a wallet in the street?", audio: "audio7.mp3" },
+            { num: 8, words: "would had she where if weekend a free she go".split(" "), correct: "Where would she go if she had a free weekend?", audio: "audio8.mp3" }
+        ];
+
+        // --- ACTIVITY 6 DATA (Likert Statements) ---
+        const act6Statements = [
+            "I can clearly distinguish between the structure of first and second conditionals.",
+            "I feel confident deciding when to use the subjunctive form 'were' instead of 'was'.",
+            "I can construct accurate interrogative and negative sentences using the second conditional.",
+            "I understand the semantic difference: that using the simple past describes a hypothetical present, not a past action.",
+            "I can successfully apply second conditional rules inside larger writing compositions."
+        ];
+
+        // --- CORE APPLICATION INITIALIZATION ---
+        window.onload = () => {
+            renderAct1();
+            renderAct2();
+            renderAct4();
+            renderAct6();
+            updateNavigation();
+            
+            // Dynamic Word Counter for Activity 5
+            document.getElementById('act5-textarea').addEventListener('input', function() {
+                const text = this.value.trim();
+                const count = text ? text.split(/\s+/).length : 0;
+                const counter = document.getElementById('act5-wordcount');
+                counter.textContent = `Word Count: ${count}`;
+                if (count >= 120) {
+                    counter.className = "bg-emerald-50 text-emerald-700 rounded-full px-3 py-1 border border-emerald-200 font-bold";
+                } else {
+                    counter.className = "bg-slate-100 rounded-full px-3 py-1 border border-slate-200 font-medium";
+                }
+            });
+        };
+
+        // --- NAVIGATION HANDLER ---
+        function updateNavigation() {
+            // Hide all views
+            for(let i = 0; i < totalSections; i++) {
+                document.getElementById(`section-${i}`).classList.add('hidden');
+            }
+            // Show current view
+            document.getElementById(`section-${currentSection}`).classList.remove('hidden');
+            
+            // Re-render Progress elements
+            const progressPct = ((currentSection + 1) / totalSections) * 100;
+            document.getElementById('progress-bar').style.width = `${progressPct}%`;
+            document.getElementById('progress-bubble').textContent = `Section ${currentSection + 1} of ${totalSections}`;
+
+            // Back Action button
+            document.getElementById('btn-prev').classList.toggle('hidden', currentSection === 0);
+            
+            // Switch navigation context based on page index
+            if (currentSection === totalSections - 1) { // Results dashboard
+                document.getElementById('btn-next').classList.add('hidden');
+                document.getElementById('btn-submit').classList.add('hidden');
+            } else if (currentSection === totalSections - 2) { // Self-Evaluation (Activity 6)
+                document.getElementById('btn-next').classList.add('hidden');
+                document.getElementById('btn-submit').classList.remove('hidden');
+            } else { // Standard Activity step
+                document.getElementById('btn-next').classList.remove('hidden');
+                document.getElementById('btn-submit').classList.add('hidden');
+            }
+            
+            // Smoothly go to the top of the page
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function nextSection() {
+            if (currentSection < totalSections - 1) { 
+                currentSection++; 
+                updateNavigation(); 
+            }
+        }
+        function prevSection() {
+            if (currentSection > 0) { 
+                currentSection--; 
+                updateNavigation(); 
+            }
+        }
+
+        // --- DYNAMIC RENDERING ENGINES ---
+        function renderAct1() {
+            const container = document.getElementById('act1-container');
+            act1Data.forEach((item, index) => {
+                const parts = item.text.split('[input]');
+                const div = document.createElement('div');
+                div.className = "bg-slate-50 border border-slate-100 p-4 rounded-xl flex flex-wrap items-center gap-2 hover:bg-slate-100/50 transition-all text-sm md:text-base";
+                div.innerHTML = `
+                    <span class="font-bold text-indigo-600 mr-1">${index + 1}.</span>
+                    <span class="text-slate-700">${parts[0]}</span>
+                    <input type="text" id="act1-input-${index}" class="border-b-2 border-slate-400 focus:border-indigo-600 focus:outline-none text-center px-2 py-0.5 font-bold text-indigo-800 bg-transparent transition-all w-40" autocomplete="off">
+                    <span class="text-slate-700">${parts[1]}</span>
+                    <span id="act1-fb-${index}" class="ml-2 font-bold text-sm"></span>
+                `;
+                container.appendChild(div);
+            });
+        }
+
+        // --- THE REST OF THE FUNCTIONS REMAIN COMPLETELY IDENTICAL ---
+        function renderAct2() {
+            const container = document.getElementById('act2-container');
+            act2Questions.forEach((q, qIndex) => {
+                let optionsHtml = '';
+                q.options.forEach((opt, oIndex) => {
+                    optionsHtml += `
+                        <label class="flex items-start gap-3 p-3.5 rounded-xl border border-slate-200 cursor-pointer hover:bg-indigo-50/50 hover:border-indigo-200 transition-all text-sm text-slate-700" id="act2-label-${qIndex}-${oIndex}">
+                            <input type="radio" name="act2-q${qIndex}" value="${oIndex}" class="mt-0.5 h-4 w-4 text-indigo-600 focus:ring-indigo-500 border-slate-300">
+                            <span>${opt}</span>
+                        </label>
+                    `;
+                });
+                const div = document.createElement('div');
+                div.className = "bg-white border border-slate-200 p-5 rounded-xl shadow-sm";
+                div.innerHTML = `
+                    <p class="font-bold text-slate-900 mb-4 text-base">${q.q}</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                        ${optionsHtml}
+                    </div>
+                    <div id="act2-fb-${qIndex}" class="mt-3 text-xs font-semibold hidden"></div>
+                `;
+                container.appendChild(div);
+            });
+        }
+
+        function renderAct4() {
+            const container = document.getElementById('act4-container');
+            act4Data.forEach((item, index) => {
+                const shuffledWords = [...item.words].sort(() => Math.random() - 0.5);
+                state.act4Answers[index] = { bank: shuffledWords, answer: [] };
+
+                const div = document.createElement('div');
+                div.className = "bg-slate-50 border border-slate-200 p-5 rounded-2xl";
+                div.innerHTML = `
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 mb-4">
+                        <p class="font-bold text-indigo-950 text-base">Question Phrase ${item.num}</p>
+                        <!-- Integrated Custom Audio Tag -->
+                        <audio controls src="${item.audio}" class="shadow-sm w-full sm:w-56" onerror="console.log('Audio file placeholder: ${item.audio}')">
+                            Your browser does not support audio elements.
+                        </audio>
+                    </div>
+                    
+                    <!-- Syntactic Output Container -->
+                    <div id="act4-ans-${index}" class="min-h-[64px] bg-white border-2 border-dashed border-slate-300 rounded-xl p-3 mb-4 flex flex-wrap gap-2 items-center cursor-pointer transition-colors hover:border-indigo-400">
+                        <span class="text-slate-400 text-xs italic pointer-events-none w-full text-center" id="act4-placeholder-${index}">Tap word chips below to re-arrange...</span>
+                    </div>
+                    
+                    <!-- Interactive Word Bank -->
+                    <div id="act4-bank-${index}" class="flex flex-wrap gap-2 p-2 bg-slate-100 rounded-xl border border-slate-200 min-h-[50px]">
+                    </div>
+                    
+                    <div id="act4-fb-${index}" class="mt-2 text-xs font-semibold"></div>
+                `;
+                container.appendChild(div);
+                renderAct4Row(index);
+            });
+        }
+
+        function renderAct4Row(index) {
+            if(state.completed.act4) return;
+
+            const bankContainer = document.getElementById(`act4-bank-${index}`);
+            const ansContainer = document.getElementById(`act4-ans-${index}`);
+            const placeholder = document.getElementById(`act4-placeholder-${index}`);
+            
+            bankContainer.innerHTML = '';
+            Array.from(ansContainer.children).forEach(child => {
+                if(child.id !== `act4-placeholder-${index}`) child.remove();
+            });
+
+            if (state.act4Answers[index].answer.length > 0) {
+                placeholder.style.display = 'none';
+            } else {
+                placeholder.style.display = 'block';
+            }
+
+            // Populate Available Options
+            state.act4Answers[index].bank.forEach((word, wIndex) => {
+                const btn = document.createElement('button');
+                btn.className = "word-pill bg-white text-slate-800 text-xs font-semibold py-1.5 px-3 rounded-lg shadow-sm border border-slate-300 hover:bg-indigo-50 hover:border-indigo-300";
+                btn.innerText = word;
+                btn.onclick = () => moveWord(index, 'bank', wIndex);
+                bankContainer.appendChild(btn);
+            });
+
+            // Populate Output Target
+            state.act4Answers[index].answer.forEach((word, wIndex) => {
+                const btn = document.createElement('button');
+                btn.className = "word-pill bg-indigo-600 text-white text-xs font-semibold py-1.5 px-3 rounded-lg shadow-sm border border-indigo-700 hover:bg-indigo-500";
+                btn.innerText = word;
+                btn.onclick = () => moveWord(index, 'answer', wIndex);
+                ansContainer.appendChild(btn);
+            });
+        }
+
+        function moveWord(rowIndex, source, wordIndex) {
+            if(state.completed.act4) return;
+
+            if (source === 'bank') {
+                const word = state.act4Answers[rowIndex].bank.splice(wordIndex, 1)[0];
+                state.act4Answers[rowIndex].answer.push(word);
+            } else {
+                const word = state.act4Answers[rowIndex].answer.splice(wordIndex, 1)[0];
+                state.act4Answers[rowIndex].bank.push(word);
+            }
+            renderAct4Row(rowIndex);
+        }
+
+        function renderAct6() {
+            const container = document.getElementById('act6-container');
+            act6Statements.forEach((stmt, index) => {
+                let radios = '';
+                for(let i = 1; i <= 5; i++) {
+                    radios += `
+                        <td class="p-4 text-center">
+                            <input type="radio" name="act6-q${index}" value="${i}" class="h-4 w-4 text-indigo-600 border-slate-300 focus:ring-indigo-500">
+                        </td>`;
+                }
+                const tr = document.createElement('tr');
+                tr.className = "hover:bg-slate-50/50 transition-all";
+                tr.innerHTML = `
+                    <td class="p-4 text-slate-800 font-medium text-xs md:text-sm leading-relaxed">${stmt}</td>
+                    ${radios}
+                `;
+                container.appendChild(tr);
+            });
+        }
+
+        // --- METRIC AND CHECK ENGINES ---
+
+        function checkAct1() {
+            if (state.completed.act1) return;
+            let score = 0;
+            act1Data.forEach((item, index) => {
+                const input = document.getElementById(`act1-input-${index}`);
+                const fb = document.getElementById(`act1-fb-${index}`);
+                const val = input.value.trim().toLowerCase();
+                input.disabled = true;
+                
+                if (val === item.answer.toLowerCase() || (item.alt && val === item.alt.toLowerCase())) {
+                    score++;
+                    input.classList.add('input-correct');
+                    fb.innerHTML = 'Correct ✓';
+                    fb.className = "ml-2 text-emerald-600 text-xs font-semibold";
+                } else {
+                    input.classList.add('input-incorrect');
+                    fb.innerHTML = `Incorrect (Expected: "${item.answer}") ✗`;
+                    fb.className = "ml-2 text-rose-600 text-xs font-semibold";
+                }
+            });
+            state.scores.act1 = score;
+            state.completed.act1 = true;
+            document.getElementById('check-act1-btn').disabled = true;
+            document.getElementById('check-act1-btn').innerText = `Completed (${score}/20)`;
+            document.getElementById('check-act1-btn').classList.replace('bg-emerald-600', 'bg-slate-500');
+        }
+
+        function checkAct2() {
+            if (state.completed.act2) return;
+            let score = 0;
+            act2Questions.forEach((q, qIndex) => {
+                const selected = document.querySelector(`input[name="act2-q${qIndex}"]:checked`);
+                const fb = document.getElementById(`act2-fb-${qIndex}`);
+                fb.classList.remove('hidden');
+                
+                // Block future modifications
+                const radios = document.querySelectorAll(`input[name="act2-q${qIndex}"]`);
+                radios.forEach(r => r.disabled = true);
+
+                if (selected && parseInt(selected.value) === q.correctIndex) {
+                    score++;
+                    fb.innerHTML = 'Correct Selection ✓';
+                    fb.className = "mt-3 text-xs font-bold text-emerald-600 bg-emerald-50 border border-emerald-100 p-2.5 rounded-lg";
+                    document.getElementById(`act2-label-${qIndex}-${selected.value}`).classList.add('bg-emerald-50', 'border-emerald-500');
+                } else {
+                    fb.innerHTML = `Incorrect selection ✗. Accurate resolution was: "${q.options[q.correctIndex]}"`;
+                    fb.className = "mt-3 text-xs font-bold text-rose-600 bg-rose-50 border border-rose-100 p-2.5 rounded-lg";
+                    if(selected) {
+                        document.getElementById(`act2-label-${qIndex}-${selected.value}`).classList.add('bg-rose-50', 'border-rose-300');
+                    }
+                }
+            });
+            state.scores.act2 = score;
+            state.completed.act2 = true;
+            document.getElementById('check-act2-btn').disabled = true;
+            document.getElementById('check-act2-btn').innerText = `Completed (${score}/8)`;
+            document.getElementById('check-act2-btn').classList.replace('bg-emerald-600', 'bg-slate-500');
+        }
+
+        function lockAct3() {
+            if (state.completed.act3) return;
+            for(let i = 1; i <= 6; i++) {
+                document.getElementById(`act3-q${i}`).disabled = true;
+                document.getElementById(`act3-q${i}`).classList.add('bg-slate-100', 'text-slate-500');
+            }
+            state.completed.act3 = true;
+            document.getElementById('check-act3-btn').disabled = true;
+            document.getElementById('check-act3-btn').innerText = "Locked ✓";
+            document.getElementById('check-act3-btn').classList.replace('bg-indigo-600', 'bg-slate-500');
+        }
+
+        function checkAct4() {
+            if (state.completed.act4) return;
+            let score = 0;
+            
+            act4Data.forEach((item, index) => {
+                const userSentence = state.act4Answers[index].answer.join(" ");
+                // Normalize characters for validation checking
+                const cleanUser = userSentence.toLowerCase().replace(/[^a-z0-9\s]/g, '').replace(/\s+/g, ' ').trim();
+                const cleanCorrect = item.correct.toLowerCase().replace(/[^a-z0-9\s]/g, '').replace(/\s+/g, ' ').trim();
+                
+                const fb = document.getElementById(`act4-fb-${index}`);
+                const ansBox = document.getElementById(`act4-ans-${index}`);
+                
+                if (cleanUser === cleanCorrect) {
+                    score++;
+                    ansBox.classList.replace('border-dashed', 'border-slate-300');
+                    ansBox.classList.add('border-emerald-500', 'bg-emerald-50/50');
+                    fb.innerHTML = 'Correct Order ✓';
+                    fb.className = "mt-2 text-xs font-bold text-emerald-600";
+                } else {
+                    ansBox.classList.replace('border-dashed', 'border-slate-300');
+                    ansBox.classList.add('border-rose-400', 'bg-rose-50/50');
+                    fb.innerHTML = `Incorrect ✗. Expected structure: "${item.correct}"`;
+                    fb.className = "mt-2 text-xs font-bold text-rose-600";
+                }
+            });
+
+            state.scores.act4 = score;
+            state.completed.act4 = true;
+            document.getElementById('check-act4-btn').disabled = true;
+            document.getElementById('check-act4-btn').innerText = `Completed (${score}/8)`;
+            document.getElementById('check-act4-btn').classList.replace('bg-emerald-600', 'bg-slate-500');
+            
+            // Re-render row options to lock events
+            act4Data.forEach((_, i) => renderAct4Row(i));
+        }
+
+        function checkAct5() {
+            if (state.completed.act5) return;
+            const textarea = document.getElementById('act5-textarea');
+            const text = textarea.value.trim();
+            const words = text ? text.split(/\s+/) : [];
+            const fbBox = document.getElementById('act5-feedback');
+            
+            textarea.disabled = true;
+            textarea.classList.add('bg-slate-50', 'text-slate-500');
+            fbBox.classList.remove('hidden');
+
+            let errors = [];
+            let score = 100;
+
+            // 1. Core word count verification
+            if (words.length < 120) {
+                errors.push(`<strong>Word Count deficit:</strong> Your text contains ${words.length} words. The assignment requests a minimum of 120.`);
+                score -= 30;
+            }
+
+            // 2. Presence of Hypothetical Clause particles
+            const ifMatches = text.match(/\bif\b/gi);
+            if (!ifMatches || ifMatches.length < 2) {
+                errors.push("<strong>Conditional Clauses:</strong> Use of 'if' detected less than twice. Secure your conditional clauses.");
+                score -= 20;
+            }
+
+            // 3. Conditional result aux matching
+            const modalMatches = text.match(/\b(would|wouldn't|could|couldn't|might|might not)\b/gi);
+            if (!modalMatches || modalMatches.length < 2) {
+                errors.push("<strong>Result Modals:</strong> Missing expected 'would'/'could'/'might' auxiliary frames.");
+                score -= 20;
+            }
+
+            // 4. Case constraints verification
+            if (text.length > 0 && text[0] !== text[0].toUpperCase()) {
+                errors.push("<strong>Basic Capitalization:</strong> First word of initial sentence must begin with an uppercase character.");
+                score -= 15;
+            }
+
+            // 5. Normal terminating punctuation validation
+            if (text.length > 0 && !/[.!?]$/.test(text)) {
+                errors.push("<strong>Punctuation terminal:</strong> Complete sentences must end with appropriate terminal punctuation (.).");
+                score -= 15;
+            }
+
+            if (score < 0) score = 0;
+            state.scores.act5_quality = score;
+            
+            let fbHtml = `<h4 class="font-bold text-base mb-3 text-slate-900">Syntactic Review Outcome (Score: ${score}/100)</h4>`;
+            if (errors.length === 0) {
+                fbBox.className = "mt-6 p-5 rounded-xl border border-emerald-200 bg-emerald-50 text-emerald-800 text-sm";
+                fbHtml += `<p class="font-medium">Excellent execution! Your response respects the target academic constraints. Mr. Rocha will finalize evaluation.</p>`;
+            } else {
+                fbBox.className = "mt-6 p-5 rounded-xl border border-rose-200 bg-rose-50 text-rose-800 text-sm";
+                fbHtml += `
+                    <p class="font-medium mb-3 text-rose-950">Recommended composition adjustments prior to final submittal:</p>
+                    <ul class="list-disc pl-5 space-y-1.5">
+                        ${errors.map(err => `<li>${err}</li>`).join('')}
+                    </ul>`;
+            }
+            
+            fbBox.innerHTML = fbHtml;
+            state.completed.act5 = true;
+            document.getElementById('check-act5-btn').disabled = true;
+            document.getElementById('check-act5-btn').innerText = "Review Finalized";
+            document.getElementById('check-act5-btn').classList.replace('bg-indigo-600', 'bg-slate-500');
+        }
+
+        // --- GRADIENT ANALYSIS & CHART PRESENTATION ---
+        function submitWorksheet() {
+            // Validate Identification data has been provided
+            const name = document.getElementById('student-name').value.trim();
+            const date = document.getElementById('student-date').value;
+            
+            if (!name) {
+                alert("Attention Required: Please enter your full name on Section 1 to record progress.");
+                currentSection = 0;
+                updateNavigation();
+                return;
+            }
+
+            // Auto-calculate any un-verified activities upon direct submit
+            if(!state.completed.act1) checkAct1();
+            if(!state.completed.act2) checkAct2();
+            if(!state.completed.act3) lockAct3();
+            if(!state.completed.act4) checkAct4();
+            if(!state.completed.act5) checkAct5();
+            
+            // Compile skill scores
+            const pct1 = (state.scores.act1 / state.maxScores.act1) * 100;
+            const pct2 = (state.scores.act2 / state.maxScores.act2) * 100;
+            const pct4 = (state.scores.act4 / state.maxScores.act4) * 100;
+            const pct5 = state.scores.act5_quality;
+
+            // Generate overall weighted performance metric
+            const overall = Math.round((pct1 * 0.35) + (pct2 * 0.20) + (pct4 * 0.25) + (pct5 * 0.20));
+            
+            // Format Presentation components
+            document.getElementById('final-score-circle').innerText = `${overall}%`;
+            document.getElementById('results-student-info').innerHTML = `
+                Student name: <strong>${name}</strong> | Assessment Date: <strong>${date ? date : 'Not Selected'}</strong>
+            `;
+            
+            let advisoryText = "";
+            if(overall >= 90) {
+                advisoryText = `Exceptional mastery demonstrated! You display a precise academic intuition for hypothetical structures. Excellent work.`;
+            } else if(overall >= 75) {
+                advisoryText = `Solid performance! You have captured the key conceptual aspects, though small details in spelling and syntax require focused revision.`;
+            } else if(overall >= 60) {
+                advisoryText = `Passing grade completed. However, there are systemic structural discrepancies. Review grammar formulas carefully.`;
+            } else {
+                advisoryText = `Attention: Score indicates critical structural misconceptions. Please complete targeted exercises and consult Mr. Rocha.`;
+            }
+            document.getElementById('final-score-text').innerText = advisoryText;
+
+            // Generate Recommendations list
+            generateRecommendationsList(pct1, pct2, pct4, pct5);
+
+            // Instantiate Chart Graphics
+            drawVisualAnalytics(pct1, pct2, pct4, pct5);
+
+            // Move user to dashboard display
+            currentSection = totalSections - 1;
+            updateNavigation();
+        }
+
+        function generateRecommendationsList(pct1, pct2, pct4, pct5) {
+            const list = document.getElementById('recommendations-list');
+            list.innerHTML = '';
+            let recs = [];
+            
+            // Rules-based diagnostic generation
+            if(pct1 < 100) {
+                recs.push("<strong>Verb Inflections:</strong> Review standard simple past irregular formations to ensure the 'if' clause operates in the proper tense.");
+            } else {
+                recs.push("<strong>Grammar Excellence:</strong> Mastered. Challenge yourself by incorporating 'could' and 'might' within hypothetical clauses.");
+            }
+
+            if(pct2 < 85) {
+                recs.push("<strong>Passage Synthesis:</strong> Practice scanning for markers like 'were', 'if only', and 'unless' inside high-level prose to comprehend imagined outcomes.");
+            } else {
+                recs.push("<strong>Text Comprehension:</strong> Strong analysis. Read editorial opinions or scientific hypotheticals to discover stylistic structures.");
+            }
+
+            if(pct4 < 100) {
+                recs.push("<strong>Phonological Association:</strong> Utilize the text audio files again to hear natural clause boundaries and internal pauses.");
+            } else {
+                recs.push("<strong>Syntactic Intuition:</strong> Outstanding word placement. Ensure punctuation (comma separation) is consistently applied.");
+            }
+
+            if(pct5 < 75) {
+                recs.push("<strong>Structural Writing:</strong> Dedicate revision cycles strictly to sentence segmentation to ensure compound clauses do not become run-on thoughts.");
+            } else {
+                recs.push("<strong>Composition Flow:</strong> Your academic prose is strong. Utilize more transition markers like 'provided that' or 'on the condition that'.");
+            }
+
+            // Read self-assessment
+            let selfAssValue = 0, selfAssCount = 0;
+            for(let i=0; i<5; i++){
+                const val = document.querySelector(`input[name="act6-q${i}"]:checked`);
+                if(val) { selfAssValue += parseInt(val.value); selfAssCount++; }
+            }
+            
+            if(selfAssCount > 0 && (selfAssValue/selfAssCount) < 3.8) {
+                recs.push("<strong>Concept Mapping:</strong> Create a physical visual timeline comparing imaginary present versus actual realities.");
+                recs.push("<strong>Instructional Feedback:</strong> Schedule a 5-minute review block during tutoring hours to clear up concerns.");
+            } else {
+                recs.push("<strong>Self-Monitoring:</strong> Your self-confidence aligns with your results. Assist classmates struggling with word order.");
+                recs.push("<strong>Practical Practice:</strong> Maintain an English journal entry exploring hypothetical conditions in your weekly routines.");
+            }
+
+            // Fill standard directives to enforce exactly 8 recommendations
+            const standardDirectives = [
+                "<strong>Phonetic Flow:</strong> Practice reading your compositions aloud to map native prosody and stresses.",
+                "<strong>Negative Structures:</strong> Dedicate practice specifically to the placement of auxiliary negative contractions (e.g., 'wouldn't have').",
+                "<strong>Creative Hypotheticals:</strong> Invent conditional situations based on school sports and video games to internalize structure.",
+                "<strong>Target Vocabulary:</strong> Incorporate stronger vocabulary verbs instead of simple actions inside results blocks.",
+                "<strong>Grammar Matrix:</strong> Periodically review the second conditional formulas alongside first conditionals to prevent structure mixture."
+            ];
+
+            while(recs.length < 8 && standardDirectives.length > 0) {
+                recs.push(standardDirectives.shift());
+            }
+
+            // Slice just in case
+            recs = recs.slice(0, 8);
+
+            recs.forEach((rec, idx) => {
+                const li = document.createElement('li');
+                li.className = "flex items-start gap-3 text-slate-700 text-sm leading-relaxed";
+                li.innerHTML = `
+                    <span class="flex-shrink-0 bg-indigo-600 text-white rounded-full h-6 w-6 flex items-center justify-center font-bold text-xs mt-0.5">
+                        ${idx + 1}
+                    </span>
+                    <span>${rec}</span>
+                `;
+                list.appendChild(li);
+            });
+        }
+
+        function drawVisualAnalytics(pct1, pct2, pct4, pct5) {
+            const ctx = document.getElementById('resultsChart').getContext('2d');
+            
+            if(chartInstance) chartInstance.destroy();
+
+            chartInstance = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: ['Act 1: Cloze', 'Act 2: Reading', 'Act 4: Syntax', 'Act 5: Writing'],
+                    datasets: [{
+                        label: 'Performance (%)',
+                        data: [pct1, pct2, pct4, pct5],
+                        backgroundColor: [
+                            'rgba(99, 102, 241, 0.85)',  // Indigo
+                            'rgba(16, 185, 129, 0.85)',  // Emerald
+                            'rgba(245, 158, 11, 0.85)',  // Amber
+                            'rgba(139, 92, 246, 0.85)'   // Violet
+                        ],
+                        borderColor: [
+                            'rgb(79, 70, 229)',
+                            'rgb(5, 150, 105)',
+                            'rgb(217, 119, 6)',
+                            'rgb(124, 58, 237)'
+                        ],
+                        borderWidth: 2,
+                        borderRadius: 8,
+                        barThickness: 28
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            max: 100,
+                            ticks: {
+                                font: { family: 'Lexend', size: 10 }
+                            },
+                            grid: {
+                                color: '#f1f5f9'
+                            }
+                        },
+                        x: {
+                            ticks: {
+                                font: { family: 'Lexend', size: 10 }
+                            },
+                            grid: {
+                                display: false
+                            }
+                        }
+                    },
+                    plugins: {
+                        legend: { display: false },
+                        title: {
+                            display: true,
+                            text: 'Activity Metrics Summary',
+                            font: { family: 'Lexend', size: 14, weight: 'bold' },
+                            color: '#1e293b',
+                            padding: 15
+                        }
+                    }
+                }
+            });
+        }
+    </script>
+</body>
+</html>
